@@ -62,7 +62,7 @@ Zomato operates across multiple countries and maintains restaurant data in separ
 ---
 
 ## 📷 Dashboard Preview
-![Zomato Dashboard](Project%20ScreenShots.png)
+![Zomato Dashboard](https://github.com/Ankitsinha278/Zomato-Worldwide-Report/blob/main/Project%20ScreenShot.png)
 
 ---
 
